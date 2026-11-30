@@ -1,6 +1,6 @@
 # regrevia.github.io
 
-谭懿铖的个人主页仓库。站点已迁到自有域名 **https://regrevia.com**，本仓库只剩一个跳转页。
+yc 的个人主页仓库。站点已迁到自有域名 **https://regrevia.com**，本仓库只剩一个跳转页。
 
 - 主页：https://regrevia.com
 - 本域名（`regrevia.github.io`）保留跳转，旧链接继续可用
